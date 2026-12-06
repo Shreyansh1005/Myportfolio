@@ -2,7 +2,7 @@
   "name": "shreyansh-portfolio",
   "version": "2.0.0",
   "private": true,
-  "homepage": "https://shreyansh1005.github.io/portfolio",
+  "homepage": ".",
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
